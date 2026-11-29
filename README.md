@@ -107,9 +107,15 @@ ExBingo 是一个多人 **Bingo** 模组：每队一张 5×5 卡片，格子写�
 - [自定义棋盘教程](模组内容教程/自定义棋盘教程.md) —— 精确指定每个目标
 - [Bingo 指令教程](模组内容教程/Bingo指令教程.md) —— 指令速查
 
-## 许可
+## 致谢与许可
 
-基于 Yet Another Bingo，以 `LGPL-3.0-only` 分发。队伍箱与传送参考 MIT 许可的 [YetAnotherBingo-TeamChest](https://github.com/ImCZFy/YetAnotherBingo-TeamChest)。详见 [LICENSE](LICENSE)、[COPYING](COPYING)、[NOTICE](NOTICE)、[CHANGELOG.md](CHANGELOG.md)。
+这个模组能存在，靠的是前人的工作：
+
+- **[Yet Another Bingo](https://modrinth.com/mod/yet-another-minecraft-bingo)** —— 原版模组，作者 horrificdev 与所有贡献者。玩法、代码、数据与翻译都源自这里，本项目只是把它移植到 NeoForge 1.21.1。
+- **ExBingo 移植版** —— 这次 NeoForge 1.21.1 移植与后续维护的工作，感谢参与移植、测试与反馈的每一位。
+- **[YetAnotherBingo-TeamChest](https://github.com/ImCZFy/YetAnotherBingo-TeamChest)** —— ChengZhiFy 的作品（MIT），队伍共享箱与同队传送的设计参考了它。
+
+本项目以 `LGPL-3.0-only` 分发。完整来源与鸣谢见 [NOTICE](NOTICE)，许可全文见 [LICENSE](LICENSE) 与 [COPYING](COPYING)，版本历史见 [CHANGELOG.md](CHANGELOG.md)。
 
 </details>
 
@@ -220,8 +226,14 @@ Requires **JDK 21**. The first build is slow (downloads and decompiles the game)
 - [Custom board tutorial](模组内容教程/自定义棋盘教程.md) — specifying every goal precisely
 - [Command reference](模组内容教程/Bingo指令教程.md) — command cheat sheet
 
-## License
+## Credits & License
 
-A derivative of Yet Another Bingo, distributed under `LGPL-3.0-only`. The team chest and teleport reference the MIT-licensed [YetAnotherBingo-TeamChest](https://github.com/ImCZFy/YetAnotherBingo-TeamChest). See [LICENSE](LICENSE), [COPYING](COPYING), [NOTICE](NOTICE), [CHANGELOG.md](CHANGELOG.md).
+This mod exists thanks to the work of others:
+
+- **[Yet Another Bingo](https://modrinth.com/mod/yet-another-minecraft-bingo)** — the original mod by horrificdev and all its contributors. The gameplay, code, data and translations come from there; this project only brings them to NeoForge 1.21.1.
+- **The ExBingo port** — thanks to everyone who worked on the NeoForge 1.21.1 port, and to those who tested it and reported issues.
+- **[YetAnotherBingo-TeamChest](https://github.com/ImCZFy/YetAnotherBingo-TeamChest)** — by ChengZhiFy (MIT). The team chest and team teleport are modelled on it.
+
+Distributed under `LGPL-3.0-only`. Full sources and credits are in [NOTICE](NOTICE); the license texts are in [LICENSE](LICENSE) and [COPYING](COPYING); release history is in [CHANGELOG.md](CHANGELOG.md).
 
 </details>
