@@ -15,6 +15,7 @@ mod id and resource namespace.
 
 Credits:
 - Yet Another Bingo by horrificdev and contributors.
+- ExBingo: the initial NeoForge 1.21.1 port by yinfires.
 - Bingo Card HUD and "Bingo!" button textures by marceles.
 - Portions of the original project were inspired by Extremelyd1/minecraft-bingo.
 - Translations were contributed through the upstream CrowdIn project and its community.
