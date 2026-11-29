@@ -112,7 +112,7 @@ ExBingo 是一个多人 **Bingo** 模组：每队一张 5×5 卡片，格子写�
 这个模组能存在，靠的是前人的工作：
 
 - **[Yet Another Bingo](https://modrinth.com/mod/yet-another-minecraft-bingo)** —— 原版模组，作者 horrificdev 与所有贡献者。玩法、代码、数据与翻译都源自这里，本项目只是把它移植到 NeoForge 1.21.1。
-- **ExBingo 移植版** —— 最初的 NeoForge 1.21.1 移植由 **yinfires** 完成，此后的维护、测试与反馈也离不开每一位参与者。
+- **[ExBingo](https://github.com/yinfires/ExBingo)** —— 最初的 NeoForge 1.21.1 移植由 **yinfires** 完成，此后的维护、测试与反馈也离不开每一位参与者。
 - **[YetAnotherBingo-TeamChest](https://github.com/ImCZFy/YetAnotherBingo-TeamChest)** —— ChengZhiFy 的作品（MIT），队伍共享箱与同队传送的设计参考了它。
 
 本项目以 `LGPL-3.0-only` 分发。完整来源与鸣谢见 [NOTICE](NOTICE)，许可全文见 [LICENSE](LICENSE) 与 [COPYING](COPYING)，版本历史见 [CHANGELOG.md](CHANGELOG.md)。
@@ -231,7 +231,7 @@ Requires **JDK 21**. The first build is slow (downloads and decompiles the game)
 This mod exists thanks to the work of others:
 
 - **[Yet Another Bingo](https://modrinth.com/mod/yet-another-minecraft-bingo)** — the original mod by horrificdev and all its contributors. The gameplay, code, data and translations come from there; this project only brings them to NeoForge 1.21.1.
-- **The ExBingo port** — the initial NeoForge 1.21.1 port was written by **yinfires**; later maintenance, testing and feedback came from everyone who contributed.
+- **[ExBingo](https://github.com/yinfires/ExBingo)** — the initial NeoForge 1.21.1 port was written by **yinfires**; later maintenance, testing and feedback came from everyone who contributed.
 - **[YetAnotherBingo-TeamChest](https://github.com/ImCZFy/YetAnotherBingo-TeamChest)** — by ChengZhiFy (MIT). The team chest and team teleport are modelled on it.
 
 Distributed under `LGPL-3.0-only`. Full sources and credits are in [NOTICE](NOTICE); the license texts are in [LICENSE](LICENSE) and [COPYING](COPYING); release history is in [CHANGELOG.md](CHANGELOG.md).
